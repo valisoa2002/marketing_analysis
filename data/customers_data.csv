@@ -1,0 +1,51 @@
+Customer_ID,Name,Age,Gender,Location,Join_Date,Total_Spent
+2001,Alice,28,Female,New York,2022-05-10,500.0
+2002,Bob,35,Male,Los Angeles,2022-06-15,750.0
+2003,Charlie,22,Male,Chicago,2022-07-20,300.0
+2004,Diana,30,Female,Houston,2022-08-25,600.0
+2005,Eva,27,Female,Phoenix,2022-09-30,450.0
+2006,Frank,40,Male,Philadelphia,2022-10-05,800.0
+2007,Grace,29,Female,San Antonio,2022-10-10,550.0
+2008,Henry,31,Male,San Diego,2022-10-15,700.0
+2009,Ivy,26,Female,Dallas,2022-10-20,400.0
+2010,Jack,33,Male,San Jose,2022-10-25,650.0
+2011,Kate,24,Female,Austin,2022-11-01,350.0
+2012,Liam,38,Male,Jacksonville,2022-11-05,900.0
+2013,Mia,27,Female,Fort Worth,2022-11-10,480.0
+2014,Noah,29,Male,Columbus,2022-11-15,520.0
+2015,Olivia,32,Female,Charlotte,2022-11-20,670.0
+2016,Peter,41,Male,San Francisco,2022-11-25,850.0
+2017,Quinn,23,Female,Indianapolis,2022-12-01,380.0
+2018,Ryan,34,Male,Seattle,2022-12-05,720.0
+2019,Sophia,28,Female,Denver,2022-12-10,590.0
+2020,Thomas,36,Male,Washington,2022-12-15,780.0
+2021,Uma,25,Female,Boston,2022-12-20,420.0
+2022,Victor,39,Male,El Paso,2022-12-25,880.0
+2023,Wendy,30,Female,Nashville,2022-12-30,530.0
+2024,Xander,27,Male,Detroit,2023-01-01,460.0
+2025,Yara,31,Female,Oklahoma City,2023-01-05,610.0
+2026,Zane,42,Male,Portland,2023-01-10,920.0
+2027,Ava,26,Female,Las Vegas,2023-01-15,440.0
+2028,Ben,37,Male,Memphis,2023-01-20,760.0
+2029,Cara,24,Female,Louisville,2023-01-25,370.0
+2030,David,35,Male,Baltimore,2023-01-30,690.0
+2031,Emma,29,Female,Milwaukee,2023-02-01,510.0
+2032,Finn,32,Male,Albuquerque,2023-02-05,640.0
+2033,Gina,28,Female,Tucson,2023-02-10,570.0
+2034,Hank,40,Male,Fresno,2023-02-15,810.0
+2035,Isla,23,Female,Sacramento,2023-02-20,390.0
+2036,Jake,33,Male,Kansas City,2023-02-25,660.0
+2037,Luna,27,Female,Mesa,2023-03-01,490.0
+2038,Mike,38,Male,Atlanta,2023-03-05,870.0
+2039,Nina,25,Female,Omaha,2023-03-10,430.0
+2040,Oscar,34,Male,Colorado Springs,2023-03-15,710.0
+2041,Penny,30,Female,Raleigh,2023-03-20,540.0
+2042,Quincy,41,Male,Virginia Beach,2023-03-25,890.0
+2043,Rose,26,Female,Long Beach,2023-03-30,470.0
+2044,Sam,36,Male,Oakland,2023-04-01,770.0
+2045,Tina,31,Female,Minneapolis,2023-04-05,620.0
+2046,Uriah,29,Male,Tulsa,2023-04-10,500.0
+2047,Vera,24,Female,Arlington,2023-04-15,410.0
+2048,Will,39,Male,New Orleans,2023-04-20,860.0
+2049,Xena,27,Female,Wichita,2023-04-25,480.0
+2050,Zack,42,Male,Cleveland,2023-04-30,910.0

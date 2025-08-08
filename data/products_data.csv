@@ -1,0 +1,21 @@
+Product_ID,Product_Name,Category,Price,Brand
+101,T-shirt,Clothing,25.0,Brand A
+102,Jeans,Clothing,75.0,Brand B
+103,Sneakers,Footwear,30.0,Brand C
+104,Jacket,Outerwear,120.0,Brand D
+105,Hat,Accessories,22.5,Brand E
+106,Dress,Clothing,65.0,Brand F
+107,Sweater,Clothing,55.0,Brand G
+108,Shoes,Footwear,80.0,Brand H
+109,Scarf,Accessories,18.0,Brand I
+110,Gloves,Accessories,20.0,Brand J
+111,Coat,Outerwear,150.0,Brand K
+112,Shorts,Clothing,35.0,Brand L
+113,Sandals,Footwear,40.0,Brand M
+114,Belt,Accessories,25.0,Brand N
+115,Socks,Clothing,12.0,Brand O
+116,Skirt,Clothing,45.0,Brand P
+117,Boots,Footwear,90.0,Brand Q
+118,Wallet,Accessories,30.0,Brand R
+119,Sunglasses,Accessories,50.0,Brand S
+120,Backpack,Accessories,60.0,Brand T
